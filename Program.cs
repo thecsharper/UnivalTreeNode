@@ -7,7 +7,8 @@
 //       1   0
 //      / \
 //     1   1
-TreeNode root = new TreeNode(0);
+
+var root = new TreeNode(0);
 root._left = new TreeNode(1);
 root._right = new TreeNode(0);
 root._right._left = new TreeNode(1);
@@ -19,18 +20,11 @@ int result = solution.CountUnivalSubtrees(root);
 Console.WriteLine($"Number of unival subtrees: {result}"); // Output: 7
 
 // Definition for a binary tree node
-public class TreeNode
+public class TreeNode(int val = 0, TreeNode? left = null, TreeNode? right = null)
 {
-    public int _val;
-    public TreeNode _left;
-    public TreeNode _right;
-
-    public TreeNode(int val = 0, TreeNode? left = null, TreeNode? right = null)
-    {
-        _val = val;
-        _left = left!;
-        _right = right!;
-    }
+    public int _val = val;
+    public TreeNode _left = left!;
+    public TreeNode _right = right!;
 }
 
 public class Solution
